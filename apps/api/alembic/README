@@ -1,0 +1,7 @@
+Async Alembic environment for GradiaSystems. Run migrations with:
+
+    uv run alembic upgrade head
+
+Generate a new revision after model changes:
+
+    uv run alembic revision --autogenerate -m "message"

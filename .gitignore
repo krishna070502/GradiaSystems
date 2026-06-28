@@ -1,0 +1,11 @@
+.claude/
+apps/api/.env
+apps/api/.venv/
+apps/web/.env.local
+apps/web/.next/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/*.tsbuildinfo
+node_modules/
